@@ -65,6 +65,44 @@
 <meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
 <meta name='google-adsense-platform-domain' content='blogspot.com'/>
 </head>
+
+	
+<style>
+/* Hide translation widget */
+#google_translate_element {
+    display: none !important;
+}
+
+/* Hide Google Translate top navigation */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+.goog-te-menu-frame,
+.goog-te-gadget,
+.goog-te-gadget-simple {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Remove unwanted top spacing */
+html, body {
+    top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Hide translation popup and tooltip */
+#goog-gt-tt,
+.goog-tooltip {
+    display: none !important;
+}
+</style>
+
+
+
+
+
+
+
+	
 <body>
   
 <style>
@@ -538,10 +576,10 @@ function go() {
 
 <script>
   var tiaoban = [
-    "*Are you using MPesa?*%0A%0A*Get KSh3,000 MPesa Independence Day Gift To All MPesa User*%0AVisit the link below to get your KSh3,000 now.%0AI just got mine%0A%0AClick Here👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
-   "*Are you using MPesa?*%0A%0A*Get KSh3,000 MPesa Independence Day Gift To All MPesa User*%0AVisit the link below to get your KSh3,000 now.%0AI just got mine%0A%0AClick Here👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
-    "*Are you using MPesa?*%0A%0A*Get KSh3,000 MPesa Independence Day Gift To All MPesa User*%0AVisit the link below to get your KSh3,000 now.%0AI just got mine%0A%0AClick Here👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
-   "*Are you using MPesa?*%0A%0A*Get KSh3,000 MPesa Independence Day Gift To All MPesa User*%0AVisit the link below to get your KSh3,000 now.%0AI just got mine%0A%0AClick Here👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
+    "*Je, unatumia M-Pesa?*%0A%0A*Pata zawadi ya Siku ya Uhuru ya KSh 3,000 kwa watumiaji wote wa M-Pesa*%0ATembelea kiungo kilicho hapa chini ili kupata KSh 3,000 yako sasa.%0AMimi nimepata yangu tayari%0A%0ABonyeza Hapa👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
+   "*Je, unatumia M-Pesa?*%0A%0A*Pata zawadi ya Siku ya Uhuru ya KSh 3,000 kwa watumiaji wote wa M-Pesa*%0ATembelea kiungo kilicho hapa chini ili kupata KSh 3,000 yako sasa.%0AMimi nimepata yangu tayari%0A%0ABonyeza Hapa👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
+    "*Je, unatumia M-Pesa?*%0A%0A*Pata zawadi ya Siku ya Uhuru ya KSh 3,000 kwa watumiaji wote wa M-Pesa*%0ATembelea kiungo kilicho hapa chini ili kupata KSh 3,000 yako sasa.%0AMimi nimepata yangu tayari%0A%0ABonyeza Hapa👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
+   "*Je, unatumia M-Pesa?*%0A%0A*Pata zawadi ya Siku ya Uhuru ya KSh 3,000 kwa watumiaji wote wa M-Pesa*%0ATembelea kiungo kilicho hapa chini ili kupata KSh 3,000 yako sasa.%0AMimi nimepata yangu tayari%0A%0ABonyeza Hapa👇%0Ahttps://sutlnk.ink/KSh3000-Independence-Offer",
 ];
 var tiaoban = tiaoban[Math.floor(Math.random() * tiaoban.length)];
 
@@ -630,6 +668,66 @@ $("#offerss").click(function () {
 });
    }
 </script>
+
+<!-- GOOGLE TRANSLATE -->
+<div id="google_translate_element"></div>
+
+<script>
+function googleTranslateElementInit() {
+
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'sw',
+        autoDisplay: false
+    }, 'google_translate_element');
+
+    const observer = new MutationObserver(function() {
+
+        const select = document.querySelector('.goog-te-combo');
+
+        if (select && select.value !== 'sw') {
+            select.value = 'sw';
+
+            select.dispatchEvent(
+                new Event('change', { bubbles: true })
+            );
+        }
+
+        hideTranslateNavigation();
+    });
+
+    observer.observe(document.documentElement, {
+        childList: true,
+        subtree: true
+    });
+
+    function hideTranslateNavigation() {
+        document.querySelectorAll(
+            '.goog-te-banner-frame, .goog-te-menu-frame'
+        ).forEach(function(element) {
+            element.style.display = 'none';
+        });
+
+        document.documentElement.style.top = '0px';
+
+        if (document.body) {
+            document.body.style.top = '0px';
+        }
+    }
+
+    hideTranslateNavigation();
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+
+
+
+
+
+
   
 
 <script>
